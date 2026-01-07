@@ -1,0 +1,408 @@
+/*Réinitialise les marges et paddings par défaut et applique une police globale pour tout le site*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+    
+}
+
+/* ---------- HEADER ---------- */
+/*Barre de navigation fixée en haut de l'écran avec un alignement flexible et un fond transparent par défaut*/
+header {
+    position: fixed; /*Permet de garder la barre de navigation visible pendant le défilement de la page*/
+    width: 100%;
+    padding: 18px 20px;
+    display: flex;/*Flex permet d’aligner et de répartir facilement les éléments dans un conteneur*/
+    justify-content: space-between;/*Titre à gauche, menu à droite*/
+    align-items: center;/*Alignement vertical*/
+    z-index: 10;/*Passe au-dessus du contenu*/
+    transition: 0.3s;
+    background: transparent;/*Laisse voir l’image derrière*/
+    text-transform: uppercase;
+}
+/* --- AJOUT SEO : Style pour le nouveau logo --- */
+header .logo {
+    font-size: 2em; /* Taille équivalente à l'ancien h1 */
+    font-weight: bold;
+    text-shadow: 1px 3px 2px black;
+    color: white;
+    transition: 0.3s;
+    cursor: default;
+    text-transform: uppercase;
+}
+
+/* Changement de couleur au scroll */
+header.scrolled .logo {
+    text-shadow: none;
+    color: black;
+}
+/*Texte blanc avec ombre pour meilleure lisibilité sur image*/
+header h1, nav ul li a {
+    text-shadow:1px 3px 2px black;
+    color: white;
+    transition: 0.3s;
+}
+/*Effet d'agrandissement de 5%*/
+header nav ul li:hover  {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+/*Header avec un fond blanc après scroll*/
+header.scrolled {
+    background: white;
+}
+/* Texte noir sans ombre après scroll*/
+header.scrolled h1,
+header.scrolled nav ul li a {
+    text-shadow:none;
+    color: black;
+}
+/* Icône du menu devient noire après scroll*/
+header.scrolled .menu {
+    color: black;
+}
+/* ---------- NAV---------- */
+/*Organise les liens en ligne horizontale avec un espace de 30px entre chaque lien */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+/*Retire le soulignement des hyperliens et définit leur taille et texte en gras*/
+nav ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+/* Icône du menu responsive, cachée sur PC et affichée uniquement sur mobile*/
+.menu {
+    margin-left: auto;/* Elle pousse l'icône au maximum vers la droite du header */
+    display: none;/* Cache l'icône ☰  */
+    font-size: 32px;
+    cursor: pointer;
+    color: white; 
+    transition: 0.3s; 
+}
+
+/* ---------- VERSION MOBILE ---------- */
+/*S'applique que si l'écran est plus petit que 850px*/
+@media (max-width: 850px) {
+/*Menu latéral caché à droite de l’écran*/
+      nav ul {
+        position: absolute;
+        top: 0;/*Aligné en haut*/
+        right: -100%;/*Caché hors de l’écran*/
+        width: 100%;
+        height: 100vh;/*Hauteur totale de l’écran*/
+        background: white;
+        flex-direction: column;
+        padding: 80px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(255, 255, 255, 0.8);
+        transition: 0.5s ease;
+        z-index: 20;/* Passe au-dessus du contenu */
+    }
+    /* Menu visible après clic */
+    nav ul.show {
+        right: 0;/* Le menu entre dans l’écran */
+    }
+    /* Style des liens du menu mobile et on enleve text shadow*/
+    nav ul li a {
+        text-shadow: none;
+        color: #222;
+        font-size: 22px;
+    }
+    /* Icône menu */
+    .menu{
+        display: block;/* Visible uniquement sur mobile */
+        z-index: 21;/* Au-dessus du menu */
+    }
+    
+}
+
+/*Une bannière pleine page avec le contenu centré verticalement et horizontalement */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: white;
+    text-align: center;
+}
+/*On ajoute un voile noir semi-transparent par-dessus l'image de fond pour faire ressortir le texte */
+.hero::after {
+    content: "";/*crée un contenu pour la voile transparent*/
+    position: absolute;
+    inset: 0;/*Force la voile à couvrir 100% de hero*/
+    background: rgba(0, 0, 0, 0.45);
+}
+/* Place le contenu au-dessus du voile transparente */
+.hero .content {
+    z-index: 9;
+}
+/* Style du titre h2 avec un text-shadow */
+.hero h1 {
+    font-size: 45px;
+    text-shadow:1px 3px 2px black;
+    
+}
+
+/* ---------- SECTIONS---------- */
+/* Section principale avec marges internes et centrage horizontal */
+.section {
+    padding: 80px 20px;
+    max-width: 1200px; 
+    margin: auto; /* Centrage de la section */
+}
+
+/* Style de titre pour séparer les groupes de cartes avec des espacement */
+.section-title {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 50px;
+}
+
+/* ---------- CARTES ---------- */
+
+/*Conteneur flexible qui organise les cartes en grille et permet le retour à la ligne automatique*/
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;/*Permet aux cartes de passer à la ligne*/
+    justify-content: center;/*Centre les cartes, même si elles sont impaires*/
+    gap: 25px;
+}
+/*Carte avec box-shadow et coins arrondis et une bonne allignement des carte avec un curseur interactive */
+.card {
+    cursor: pointer;
+    border-radius: 14px;
+    overflow: hidden;/* Empêche l’image de dépasser des bords arrondis */
+    box-shadow: 0 0 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    text-align: justify;
+    flex: 1 1 300px; /* Chaque carte commence à 300px, peut grandir ou rétrécir selon l’espace disponible */
+    max-width: 400px;/* Empêche la carte de devenir trop large si elle est seule sur la ligne */
+}
+/* Zoom de 4% et ombre plus prononcée au survol de la souris. */
+.card:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 18px rgba(0,0,0,0.25);
+}
+/*Image de la carte avec hauteur fixe de 180px et recadre l'image pour remplir la zone sans déformer*/
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+/*Espacement de 15px*/
+.card .info {
+    padding: 15px;
+}
+/*Titre de la carte avec marge de 8px en bas*/
+.card .info h4 {
+    margin-bottom: 8px;
+}
+/*Paragraphe de la carte avec taille de texte et couleur grise*/
+.card .info p {
+    font-size: 15px;
+    color: #444;
+}
+
+/* ...box ... */
+/*box avec ombre, coins arrondis, largeur max 700px, centré avec espacement */
+.box {
+    max-width: 90%;
+    margin: 60px auto ;
+    padding: 25px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    border-radius: 14px;
+    text-align: justify;
+}
+/*Titre de la box avec taille 24px et marge en bas */
+.box h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+/* Texte et listes avec taille 16px et interligne de 1.6 */
+.box p,
+.box ul {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Image dans la box, pleine largeur, coins arrondis avec marge en haut.*/
+.box img {
+    width: 100%;
+    height: auto;
+    object-fit: cover; 
+    border-radius: 10px;
+    margin-top: 20px;
+}
+/* Liste avec indentation de 20px à gauche*/
+.box ul {
+    padding-left: 20px; 
+}
+/* ...Popup... */
+/*Fond sombre semi-transparent pour isoler la fenêtre de pop up */
+.Popup {
+    display: none;
+    position: fixed;
+    z-index: 30;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+/* Fenêtre  centrée, 80% de largeur, défilable, avec animation d'apparition.*/
+.Popup-content {
+    background: white;
+    width: 80%;
+    max-width: 700px;
+    max-height: 90vh;     
+    overflow-y: auto;
+    margin: 5% auto;
+    padding: 20px;
+    border-radius: 10px;
+    animation: zoom 0.3s ease;
+    text-align: justify;
+}
+/*Liste de la popup marge décalage a gauche */
+.Popup-content ul {
+    padding-left: 20px;
+}
+/*Taille du titre principal de la popup*/
+.Popup-content h2 {
+    font-size: 24px;
+}
+
+/*Espacement sous chaque élément de texte pour aérer le contenu*/
+.Popup-content h3,
+.Popup-content ul,
+.Popup-content p {
+    padding-bottom: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/*Image de la popup avec des coins arrondis et des marges verticales*/
+.Popup-content img {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+/* Bouton de fermeture (×) positionné en haut à droite, taille 30px.*/
+.close {
+    float: right;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* ---------- CONTACT ---------- */
+/*Affiche les étiquettes en bloc au-dessus des champs avec du gras et de l'espacement*/
+.contact label {
+    display: block;
+    padding-top:10px;
+    padding-bottom:10px;
+    font-weight: bold;
+}
+/* Style des champs de saisie du formulaire */
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+}
+/* Hauteur minimale pour le champ message */
+.contact textarea {
+    min-height: 150px;
+}
+/* Style pour le bouton d'envoie */
+.submit {
+    background: #00aaff; 
+    color: white;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+/* Augmentation de 3% au survole */
+.submit:hover {
+    transform: scale(1.03);
+}
+
+/* ---------- FOOTER ---------- */
+/*Définit la zone avec un fond gris et un espacement de 50px en haut*/
+footer {
+    padding: 50px 0 0 0;
+    background: rgb(51, 48, 48); 
+}
+/*Grille CSS pour créer des colonnes réactives qui s'adaptent automatiquement à la largeur de l'écran*/
+.footer {
+    width: 100%;
+    padding: 0 20px;
+    display: grid;
+/* Aligne les informations en colonnes sur PC, empilées sur mobile */
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+/* Style les titres des colonnes du footer en blanc avec un espace en bas*/
+.footer-bas h4 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 20px;
+    position: relative;
+}
+/* définit le style des paragraphes dans le footer */
+.footer-bas p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #ccc;
+}
+/* supprime les puces*/
+.footer-bas ul {
+    list-style: none;
+}
+/* Ajoute une marge de 12px sous chaque élément de la liste */
+.footer-bas ul li {
+    margin-bottom: 12px;
+}
+/* définit l'apparence des liens cliquables */
+.footer-bas ul li a {
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+}
+/* Le lien se surligne droite au survol */
+.footer-bas ul li a:hover {
+    color: #00aaff;
+    margin-left: 5px; /* Effet de décalage au survol */
+}
+/* Crée les boutons ronds pour les réseaux sociaux (fond gris, texte blanc, cercle parfait). */
+.icone a {
+    display: inline-block;
+    height: 40px;
+    width: 40px;
+    background: gray;
+    margin: 0 10px 10px 0;
+    text-align: center;
+    line-height: 40px; 
+    border-radius: 50%;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+/* Change le fond gris en bleu quand on survole une icône de réseau social.*/
+.icone a:hover {
+    background: #00aaff;
+    color: #fff;
+}

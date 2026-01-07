@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spring - Lieux Touristiques au Japon (Tokyo, Kyoto, Fuji)</title>
+    <meta name="description" content="Visitez les lieux incontournables du Japon : Tokyo, Kyoto, Mont Fuji, Nara, Osaka. Guide touristique complet avec Spring.">
+    <link rel="canonical" href="https://spring-japon.netlify.app/tourisme.html">
+    
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://spring-japon.netlify.app/tourisme.html">
+    <meta property="og:title" content="Lieux Touristiques au Japon - Spring">
+    <meta property="og:image" content="https://spring-japon.netlify.app/Image/Tourisme/0.jpg">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9918793652410780" crossorigin="anonymous"></script>
+
+    <style>
+        header .logo { font-size: 2em; font-weight: bold; text-shadow: 1px 3px 2px black; color: white; transition: 0.3s; text-transform: uppercase; cursor: default; }
+        header.scrolled .logo { text-shadow: none; color: black; }
+        .hero h1 { font-size: 45px; text-shadow: 1px 3px 2px black; margin: 0; }
+    </style>
+</head>
+<body>
+<header>
+    <div class="logo">Spring</div>
+    <span class="menu">☰</span>
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="culture.html">Culture</a></li>
+            <li><a href="gastronomie.html">Gastronomie</a></li>
+            <li><a href="tourisme.html">Tourisme</a></li>
+            <li><a href="conseils.html">Conseils</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="hero" style="background:url('Image/Tourisme/0.jpg') no-repeat center fixed; background-size: cover;">
+    <div class="content">
+        <h1>Lieux touristiques</h1>
+        <p>Tokyo, Kyoto, Mont Fuji et bien plus...</p>
+    </div>
+</div>
+
+<div class="section">
+    <h2 class="section-title">Les Classiques</h2>
+    
+    <div class="cards-container">
+        <div class="card" onclick="openPopup('tokyoPopup')"> 
+            <img src="Image/Tourisme/1.jpg" alt="Tokyo" loading="lazy">            
+            <div class="info">
+                <h4>Tokyo</h4>
+                <p>Vibrante capitale japonaise célèbre pour son architecture moderne et son art de vivre unique.</p>
+            </div>
+        </div>
+        <div class="Popup" id="tokyoPopup">
+            <div class="Popup-content">
+                <span class="close" onclick="closePopup('tokyoPopup')">✖</span>
+                <h2>Tokyo</h2>
+                <img src="Image/Tourisme/1.jpg" alt="Tokyo" loading="lazy">       
+                <h3>Quand Modernité et Tradition se Mélangent</h3>
+                <p>Ça donne Tokyo, capitale du Japon. Cette grande mégalopole grouillante ravira tout autant les citadins que les personnes à la recherche de visites plus traditionnelles. Sorte de grand terrain de jeu, on peut dire que "tout ce dont vous avez un jour rêvé se trouve à Tokyo". C'est la ville de toutes les folies et de toutes les extravagances.</p>
+                <p><strong>À visiter :</strong> Shibuya, Asakusa, Akihabara, Tokyo Skytree.</p>
+                
+                <h3>Shopping et Mode</h3>
+                <p>Plutôt branché shopping ? Les accros de mode ne sauront plus où donner de la tête dans le quartier branché de Shibuya et celui d'Harajuku où les cosplayers et les jeunes japonais vous étonneront par leur look alternatif.</p>
+                
+                <h3>Technologies et Culture Pop</h3>
+                <p>Les fous de technologies et de culture pop japonaise, eux, trouveront leur bonheur dans les rues d'Akihabara (Akiba pour les intimes), entre boutiques de jeux vidéo, bornes d'arcades, et maid cafés.</p>
+                
+                <h3>Expériences Insolites</h3>
+                <p>Envie d'expériences insolites ? Tokyo saura vous surprendre à coup sûr !</p>
+                <ul> 
+                    <li>Cafés avec des chiens ou des chouettes à câliner</li>
+                    <li>Un show de robots géants</li>
+                    <li>Un restaurant vous plongeant dans l'univers d'Alice au Pays des Merveilles. (Voir aussi notre page <a href="gastronomie.html" style="color:#00aaff;">Gastronomie</a> pour plus d'idées gourmandes).</li>
+                    <li>Des expériences uniques qui rendront votre séjour organisé encore plus inoubliable !</li>
+                </ul>
+                
+                <div class="box">
+                    <h3>⭐ À faire</h3>
+                    <ul>
+                        <li>Visiter le temple Senso-ji, un lieu emblématique de Tokyo et participer à une cérémonie traditionnelle.</li>
+                        <li>Se promener dans le quartier de Shibuya et traverser le célèbre carrefour de Shibuya.</li>
+                        <li>Découvrir le marché aux poissons de Tsukiji, réputé pour ses fruits de mer frais et ses sushis.</li>
+                    </ul>
+                </div>     
+            </div>
+        </div>
+
+        <div class="card" onclick="openPopup('kyotoPopup')">
+            <img src="Image/Tourisme/2.jpg" alt="Kyoto" loading="lazy">
+            <div class="info">
+                <h4>Kyoto</h4>
+                <p>Capitale culturelle, artistique et intellectuelle du pays célèbre pour ses temples et jardins traditionnels.</p>
+            </div>
+        </div>
+        <div class="Popup" id="kyotoPopup">
+            <div class="Popup-content">
+                <span class="close" onclick="closePopup('kyotoPopup')">✖</span>
+                <h2>Kyoto</h2>
+                <img src="Image/Tourisme/2.jpg" alt="Kyoto" loading="lazy">
+                <h3>Découvertes à Kyoto</h3>
+                <p>Déambulez dans les ruelles étroites du quartier de Gion, célèbre pour ses maikos (apprenties geishas - en savoir plus sur la <a href="culture.html" style="color:#00aaff;">culture japonaise ici</a>), prenez le temps de vous arrêter dans une maison de thé centenaire. Faites une visite du Palais Impérial et de son jardin luxuriant, émerveillez-vous devant le Pavillon d'Or et le charmant temple Otagi Nenbutsu-ji aux 1 200 statues niché au cœur de la forêt de bambous d'Arashiyama.</p>
+                <h3>Expériences Culturelles</h3>
+                <p>Visiter Kyoto, c'est aussi l'occasion de s'initier à des arts traditionnels japonais variés comme :</p>   
+                <ul> 
+                    <li>la cérémonie du thé 🍵,</li>
+                    <li>l'Ikebana (l'art floral japonais) 🌸,</li>
+                    <li>et l'occasion de porter un vrai kimono lors d'un séjour en ryokan.</li>
+                </ul>
+                <div class="box">
+                    <h3>⭐ À faire</h3>
+                    <ul>
+                        <li>Explorer le Bamboo Grove d'Arashiyama et se laisser surprendre par l'atmosphère unique de cet endroit.</li>
+                        <li>Découvrir le château de Nijo et ses magnifiques jardins.</li>
+                        <li>Faire une promenade en bateau sur la rivière Hozu et profiter des paysages pittoresques.</li>
+                        <li>Visiter l'emblématique temple Kinkaku-ji et admirer son architecture dorée.</li>
+                        <li>Se promener dans le quartier historique de Gion et chercher à apercevoir les geishas.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" onclick="openPopup('fujiPopup')">
+            <img src="Image/Tourisme/3.webp" alt="Mont Fuji" loading="lazy">            
+            <div class="info">
+                <h4>Mont Fuji</h4>
+                <p>Volcan emblématique et symbole du Japon.</p>
+            </div>
+        </div>
+        <div class="Popup" id="fujiPopup">
+            <div class="Popup-content">
+                <span class="close" onclick="closePopup('fujiPopup')">✖</span>
+                <h2>Mont Fuji</h2>
+                <img src="Image/Tourisme/3.webp" alt="Mont Fuji" loading="lazy">                
+                <p>Randonnée, observation panoramique et photographie de paysages iconiques.</p>
+                <div class="box">
+                    <h3>⭐ À faire</h3>
+                    <ul>
+                        <li>Observer le Mont Fuji depuis le lac Kawaguchi.</li>
+                        <li>Se rendre au sommet du Mont Fuji lors d'une excursion en randonnée.</li>
+                        <li>Visiter le sanctuaire Sengen lors du festival Fujiyoshida Sengen.</li>
+                        <li>Explorer les cinq lacs autour du Mont Fuji en vélo.</li>
+                        <li>Découvrir la région d'Hakone et ses sources chaudes.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div> 
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9918793652410780" data-ad-slot="7831011605" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    
+    <div class="cards-container">
+        <div class="card" onclick="openPopup('hakonePopup')">
+            <img src="Image/Tourisme/4.jpg" alt="Hakone" loading="lazy">
+            <div class="info">
+                <h4>Hakone</h4>
+                <p>Station thermale connue pour ces lacs encerclant le grandiose Mont Fuji, point de départ pour l'ascension du volcan.</p>
+            </div>
+        </div>
+        <div class="Popup" id="hakonePopup">
+            <div class="Popup-content">
+                <span class="close" onclick="closePopup('hakonePopup')">✖</span>
+                <h2>Hakone</h2>
+                <img src="Image/Tourisme/4.jpg" alt="Hakone" loading="lazy">
+                <h3>Quand Modernité et Tradition se Mélangent</h3>
+                <p>Située à seulement 1h30 de Tokyo, la ville d'Hakone est une zone volcanique bucolique, notamment connue pour ses Cinq Lacs encerclant le grandiose Mont Fuji. Lieu stratégique, Hakone est l'un des points d'accès pour son ascension. Pour autant, il serait dommage de ne pas visiter les environs.</p>
+                <p>La vallée volcanique d'Owakudani est un véritable appel à la détente. Prenez le temps de vous relaxer, le corps immergé dans un onsen brûlant, et goûtez au kuro-tamago, ces œufs cuits dans de l'eau de source fumante.</p>
+                <p>Du haut de ses 3 776 mètres, le Mont Fuji, ou Fuji-san, est un symbole indissociable du Japon. 🌋</p>
+                <h3>Ascension du Mont Fuji</h3>
+                <p>Inscrit au patrimoine mondial de l'UNESCO, le Mont Fuji est cité en ces mots : « Fujisan, lieu sacré et source d'inspiration artistique ». Faire l'ascension de ce vénérable sommet drapé de blanc est décrit par les Japonais comme une expérience mystique et spirituelle, physiquement à la portée de tous.</p>
+                <ul>
+                    <li>Il est tout à fait possible de grimper sur une journée.</li>
+                    <li>Commencez votre ascension de nuit (comptez environ 6h de marche) pour arriver à l'aube.</li>
+                    <li>Profitez du lever du soleil, entre 4h30 et 5h30, si le temps est dégagé.</li>
+                </ul>
+                <div class="box">
+                    <h3>⭐ À faire</h3>
+                    <ul>
+                        <li>Découvrez les célèbres sources chaudes d'Hakone et détendez-vous dans les onsens traditionnels.</li>
+                        <li>Profitez d'une balade en bateau sur le lac Ashi et admirez les magnifiques paysages environnants.</li>
+                        <li>Explorez le parc national d'Hakone et admirez la vue imprenable sur le mont Fuji.</li>
+                        <li>Visitez le musée en plein air de Hakone et découvrez une collection d'art contemporain ainsi que des sculptures en plein air.</li>
+                        <li>Ne manquez pas le célèbre chemin de randonnée autour du lac Ashi, offrant des vues spectaculaires sur le paysage naturel.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" onclick="openPopup('naraPopup')">
+            <img src="Image/Tourisme/5.jpg" alt="Nara" loading="lazy">
+            <div class="info">
+                <h4>Nara</h4>
+                <p>Ville ancienne connue pour ses trésors architecturaux et ses temples historiques.</p>
+            </div>
+        </div>
+        <div class="Popup" id="naraPopup">
+            <div class="Popup-content">
+                <span class="close" onclick="closePopup('naraPopup')">✖</span>
+                <h2>Nara</h2>
+                <img src="Image/Tourisme/5.jpg" alt="Nara" loading="lazy">
+                <h3>Découverte de Nara</h3>
+                <p>Non loin de Kyoto, Nara, toute première capitale du Japon, séduira les amoureux de nature et d'art bouddhique. Bien que certains temples figurent au patrimoine mondial de l'UNESCO, la ville de Nara est connue pour une toute autre raison : ses daims en liberté. 🦌 Ils sont partout dans la ville !</p>
+                <p>Joueurs et gourmands, ils sont plus d'un millier à amuser les touristes venus spécialement pour jouir de ce spectacle insolite. C'est dans l'immense parc de Nara, le Nara Koen, qu'ils sont naturellement le plus nombreux.</p>
+                <div class="box">
+                    <h3>⭐ À faire</h3>
+                    <ul>
+                        <li>Déguster des spécialités culinaires locales</li>
+                        <li>Observer les cerfs en liberté dans le parc</li>
+                        <li>Visiter le temple Todai-ji et sa grande statue de Bouddha</li>
+                        <li>Découvrir les jardins traditionnels de Nara</li>
+                        <li>Explorer le quartier ancien de Naramachi</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" onclick="openPopup('kamakuraPopup')">
+            <img src="Image/Tourisme/6.jpg" alt="Kamakura" loading="lazy">
+            <div class="info">
+                <h4>Kamakura</h4>
+                <p>Ville située au bord de l'océan, au sud de Tokyo, renommée pour ses temples.</p>
+            </div>
+        </div>
+        <div class="Popup" id="kamakuraPopup">
+            <div class="Popup-content">
+                <span class="close" onclick="closePopup('kamakuraPopup')">✖</span>
+                <h2>Kamakura</h2>
+                <img src="Image/Tourisme/6.jpg" alt="Kamakura" loading="lazy">
+                <h3>Découverte de Kamakura</h3>
+                <p>Si vous aimez les légendes, les temples et les forêts de bambous, la jolie ville côtière de Kamakura en est remplie. Idéalement située à 1h de train de Tokyo, Kamakura est très fréquentée par les touristes et les Tokyoïtes venus se déconnecter du rythme trépidant de la ville.</p>
+                <h3>Les sites incontournables</h3>
+                <ul>
+                    <li>Sanctuaire Tsurugaoka Hachimangu : Sa vue en contre-plongée est un incontournable du site.</li>
+                    <li>Grand Bouddha de bronze du temple Kotoku-In : 🌟 Avec ses 13,5 m de haut, il est la vraie vedette de Kamakura.</li>
+                </ul>
+                <h3>Les merveilles cachées</h3>
+                <ul>
+                    <li>
+                        <p><strong>Sanctuaire Sasuke-Inari</strong></p>
+                        <p>Le sanctuaire Sasuke-Inari semble tout droit sorti du classique de Miyazaki "Le Voyage de Chihiro". Partout, des statuettes de renards de toutes tailles, parfois recouvertes de mousse, jalonnent le chemin menant à sa pagode. On dit qu'il fut construit par un illustre shogun pour remercier un messager renard apparu en rêve, qui lui aurait permis de remporter une grande bataille… 🦊</p>
+                    </li>
+                    <li>
+                        <p><strong>Sanctuaire Zeniarai-Benten</strong></p>
+                        <p>Caché au cœur d'un tunnel rocheux, le discret sanctuaire Zeniarai-Benten renferme, paraît-il, le secret de la richesse : une source magique ! Ici, on ne vient pas laver son linge, mais ses sous, littéralement. Pièces et billets sont placés dans un panier avant d'être arrosés par l'eau de la source, puis séchés. Ce rituel est censé faire fructifier vos richesses. Pourquoi ne pas, vous-même, tenter l'expérience ? 💰</p>
+                    </li>
+                </ul>
+                <div class="box">
+                    <h3>⭐ À faire</h3>
+                    <ul>
+                        <li>Se promener dans les jardins du temple Hokoku-ji</li>
+                        <li>Visiter le grand Bouddha de Kamakura</li>
+                        <li>Admirer la vue panoramique depuis le Mont Ōfuna</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9918793652410780" data-ad-slot="7831011605" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+
+    <div class="cards-container">
+        <div class="card" onclick="openPopup('hokkaidoPopup')">
+            <img src="Image/Tourisme/8.jpg" alt="Hokkaido" loading="lazy">
+            <div class="info">
+                <h4>Hokkaido</h4>
+                <p>Île la plus septentrionale du Japon, réputée pour sa fraîcheur estivale et ses activités outdoor.</p>
+            </div>
+        </div>
+        <div class="Popup" id="hokkaidoPopup">
+            <div class="Popup-content">
+                <span class="close" onclick="closePopup('hokkaidoPopup')">✖</span>
+                <h2>Hokkaido</h2>
+                <img src="Image/Tourisme/8.jpg" alt="Hokkaido" loading="lazy">    
+                <h3>Découverte d'Hokkaido</h3>
+                <p>Entre sources chaudes naturelles, paysages volcaniques et domaines skiables, Hokkaido propose un panorama d'activités pour tous les goûts. Deuxième plus grande île du Japon, elle est l'un des rares lieux où vivent encore quelques aborigènes japonais (Aïnou).</p>
+                <h3>Culture et spécialités locales</h3>
+                <p>Les amateurs de boisson houblonnée auront tout loisir de goûter la spécialité de la capitale : la bière de Sapporo. Ne manquez pas le Musée de la Bière pour découvrir son histoire.</p>
+                <h3>Événements à ne pas manquer</h3>
+                <p>Si vous êtes de passage en hiver, ne manquez surtout pas le Festival de la Neige (Sapporo Yuki Matsuri). ⛄ Durant cet événement, d'impressionnantes sculptures de glace sont exposées.</p>
+                <div class="box">
+                    <h3>⭐ À faire</h3>
+                    <ul>
+                        <li>Se promener le long des côtes et admirer la beauté des paysages naturels</li>
+                        <li>Déguster des fruits de mer frais dans les marchés locaux</li>
+                        <li>Explorer les parcs nationaux et observer la faune et la flore locales</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" onclick="openPopup('osakaPopup')">
+            <img src="Image/Tourisme/9.jpg" alt="Osaka" loading="lazy">
+            <div class="info">
+                <h4>Osaka</h4>
+                <p>Le plus grand port du Japon, célèbre pour être la capitale gastronomique du pays.</p>
+            </div>
+        </div>
+        <div class="Popup" id="osakaPopup">
+            <div class="Popup-content">
+                <span class="close" onclick="closePopup('osakaPopup')">✖</span>
+                <h2>Osaka</h2>
+                <img src="Image/Tourisme/9.jpg" alt="Osaka" loading="lazy">
+                <h3>Découverte d'Osaka</h3>
+                <p>Facilement accessible depuis la capitale, Osaka, ville portuaire, enchantera votre cœur et vos papilles. Troisième plus grande ville du Japon après Tokyo et Yokohama, elle est souvent laissée de côté par les touristes au profit de Kyoto, sa voisine. Pourtant, Osaka possède une personnalité bien à elle, tout comme ses habitants, réputés plus ouverts et décontractés.</p>
+                <p>Même si elle peut paraître moins attractive à première vue, il serait dommage de passer à côté de ce qu'elle a à offrir, notamment sur le plan gustatif ! (Voir aussi notre page <a href="gastronomie.html" style="color:#00aaff;">Gastronomie</a> pour découvrir le Takoyaki).</p>
+                <h3>Gastronomie d'Osaka</h3>
+                <p>Impossible de rater la rue Dotonbori, célèbre pour ses dizaines de restaurants et sa street food.</p>
+                <ul>
+                    <li>Okonomiyaki : omelette japonaise</li>
+                    <li>Takoyaki : beignets de poulpe</li>
+                    <li>Ikayaki : poulpe grillé à la sauce soja</li>
+                </ul>
+                <p>Ces spécialités raviront votre fin palais.</p>
+                <h3>Sites emblématiques à visiter</h3>
+                <p>Côté visites, le château d'Osaka, entouré de ses remparts et de ses douves, est l'un des plus célèbres du Japon.</p>
+                <p>Offrez-vous un instant de sérénité en visitant le temple bouddhiste Shitenno-ji, le tout premier commandé par l'Empereur aux prémices de ce courant religieux.</p>
+                <p>Pour plus d'animation, direction les quartiers de Namba et Umeda.</p>
+                <h3>Activités divertissantes</h3>
+                <p>Pourquoi ne pas faire un saut à l'aquarium vertical de Kaiyukan, renommé pour sa mascotte : le requin-baleine 🦈.</p>
+                <p>Si vous restez plusieurs jours, profitez d'une journée à Universal Studios 🎢 ou détendez-vous à l'immense Spa World 🛀.</p>
+                <div class="box">
+                    <h3>⭐ À faire</h3>
+                    <ul>
+                        <li>Explorez les jardins du parc de Tennoji pour vous détendre et admirer la beauté de la nature.</li>
+                        <li>Admirez la vue panoramique depuis l'observatoire Sky Building pour une expérience inoubliable.</li>
+                        <li>Plongez-vous dans la culture japonaise en visitant le temple Shitennoji et en découvrant ses trésors.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9918793652410780" data-ad-slot="7831011605" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+
+<footer>
+    <div class="footer">
+        <div class="footer-bas">
+            <h4>Spring</h4>
+            <p>Un site dédié à la découverte du Japon, de sa culture ancestrale à sa modernité fascinante. Explorez, dégustez et voyagez.</p>
+        </div>
+        <div class="footer-bas">
+            <h4>Navigation</h4>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="gastronomie.html">Gastronomie</a></li>
+                <li><a href="tourisme.html">Tourisme</a></li>
+                <li><a href="conseils.html">Conseils</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-bas">
+            <h4>Suivez-nous</h4>
+            <p>Rejoignez-nous sur les réseaux sociaux.</p>
+            <div class="icone">
+                <a href="https://x.com/"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
